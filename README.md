@@ -6,14 +6,14 @@ Claude Code plugin marketplace for [inspekt.gg](https://inspekt.gg). Its one plu
 
 Node 18+.
 
-1. Sign in at [inspekt.gg/dashboard](https://inspekt.gg/dashboard), start the free 10-day trial and copy the publishable key (`cs2pk_`). Add the origin of each page that loads a still or an embed under Allowed origins.
+1. Sign in at [inspekt.gg/dashboard](https://inspekt.gg/dashboard) and copy the publishable key (`cs2pk_`). It serves the embed at once, with no card. `render_still` and `inventory_lookup` need a plan or the 10-day trial, which needs a card. Add the origin of each page that loads a still or an embed under Allowed origins.
 2. Set the key before you start Claude Code:
 
    ```
    export INSPEKT_KEY=cs2pk_your_key_here
    ```
 
-   PowerShell: `$env:INSPEKT_KEY = "cs2pk_your_key_here"`. For `inventory_lookup` and `include_image`, set the secret key (`cs2sk_`) as `INSPEKT_SECRET` the same way.
+   PowerShell: `$env:INSPEKT_KEY = "cs2pk_your_key_here"`. For `inventory_lookup` and `include_image`, set the secret key (`cs2sk_`) as `INSPEKT_SECRET` the same way. A secret key needs a plan or the 10-day trial.
 3. Install the plugin:
 
    ```

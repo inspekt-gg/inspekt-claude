@@ -7,7 +7,9 @@ description: Builds inspekt.gg embeds and image URLs for CS2 skins with the insp
 
 ## Which tool
 
-- `embed_snippet`: the live 3D viewer for a page, as the `cs2embed.js` loader, a raw iframe or a React component.
+The embed works on a free key. `render_still` and `inventory_lookup` need a plan or the 10-day trial; a free key gets `402` with `plan_required`. Unless the user says they have a plan, start with `embed_snippet`.
+
+- `embed_snippet`: the live 3D viewer for a page, as the `cs2embed.js` loader, a raw iframe or a React component. `plate_` and `pano_` scenes, `bg: transparent` and `controls: full` need a plan or the 10-day trial. On a free key they draw the default and raise no error.
 - `render_still`: the `/api/still` URL and an `<img>` tag, for listing cards and Open Graph images. `include_image: true` also returns the picture; it needs `INSPEKT_SECRET` and counts as a render.
 - `catalog_search`: the catalog id and float range of a skin named in words.
 - `inventory_lookup`: the CS2 items in a public Steam inventory. Needs `INSPEKT_SECRET`.
